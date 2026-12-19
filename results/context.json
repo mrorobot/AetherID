@@ -1,0 +1,78 @@
+{
+  "regional_reference_rows": 587,
+  "rows_near_strict_centers": 63,
+  "study_label_band": 237,
+  "study_label_band_near": 61,
+  "review": [
+    {
+      "plant": "Fieni",
+      "nearest_site": "RO-001",
+      "km": 0.1709,
+      "within_1km": 1,
+      "n20_h1_dates": 61,
+      "n20_h2_dates": 86,
+      "npp_h1_dates": 52,
+      "npp_h2_dates": 82
+    },
+    {
+      "plant": "Hoghiz",
+      "nearest_site": "RO-002",
+      "km": 0.2918,
+      "within_1km": 1,
+      "n20_h1_dates": 55,
+      "n20_h2_dates": 66,
+      "npp_h1_dates": 47,
+      "npp_h2_dates": 72
+    },
+    {
+      "plant": "Medgidia",
+      "nearest_site": "RO-003",
+      "km": 0.2583,
+      "within_1km": 1,
+      "n20_h1_dates": 44,
+      "n20_h2_dates": 19,
+      "npp_h1_dates": 35,
+      "npp_h2_dates": 20
+    },
+    {
+      "plant": "Chișcădaga",
+      "nearest_site": "RO-004",
+      "km": 0.3597,
+      "within_1km": 1,
+      "n20_h1_dates": 44,
+      "n20_h2_dates": 61,
+      "npp_h1_dates": 48,
+      "npp_h2_dates": 55
+    },
+    {
+      "plant": "Câmpulung",
+      "nearest_site": "RO-005",
+      "km": 0.2109,
+      "within_1km": 1,
+      "n20_h1_dates": 34,
+      "n20_h2_dates": 56,
+      "npp_h1_dates": 37,
+      "npp_h2_dates": 50
+    },
+    {
+      "plant": "Chistag",
+      "nearest_site": "RO-006",
+      "km": 0.3087,
+      "within_1km": 1,
+      "n20_h1_dates": 33,
+      "n20_h2_dates": 57,
+      "npp_h1_dates": 35,
+      "npp_h2_dates": 52
+    },
+    {
+      "plant": "Tașca",
+      "nearest_site": "RO-002",
+      "km": 120.0004,
+      "within_1km": 0,
+      "n20_h1_dates": 20,
+      "n20_h2_dates": 22,
+      "npp_h1_dates": 20,
+      "npp_h2_dates": 22
+    }
+  ]
+}

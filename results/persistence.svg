@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="507" viewBox="0 0 1000 507" role="img" aria-labelledby="title desc">
+<title id="title">Recurring nighttime heat, July to December 2025</title>
+<desc id="desc">Proportion of locations passing the follow-up threshold, by January to June selection group. Romania was held out from the first study.</desc>
+<rect width="1000" height="507" rx="14" fill="#102f35"/>
+<g font-family="Arial, sans-serif" fill="#f3f5e9">
+<text x="38" y="52" font-size="31" font-weight="bold">Which locations stayed hot?</text>
+<text x="38" y="86" font-size="19" fill="#c6d9d4">Share meeting the persistence rule in July–December 2025</text>
+<rect x="38" y="111" width="16" height="16" fill="#79dfc0"/><text x="63" y="125" font-size="17">Passed in January–June</text>
+<rect x="322" y="111" width="16" height="16" fill="#ffbc72"/><text x="347" y="125" font-size="17">Looser comparison group</text>
+<rect x="20" y="354" width="960" height="77" rx="8" fill="#19434a"/>
+<g fill="#c6d9d4" font-size="15" text-anchor="middle">
+<text x="230" y="155">0%</text><path d="M230 164V422" stroke="#527176" stroke-dasharray="3 5"/>
+<text x="369" y="155">25%</text><path d="M369 164V422" stroke="#527176" stroke-dasharray="3 5"/>
+<text x="508" y="155">50%</text><path d="M508 164V422" stroke="#527176" stroke-dasharray="3 5"/>
+<text x="647" y="155">75%</text><path d="M647 164V422" stroke="#527176" stroke-dasharray="3 5"/>
+<text x="786" y="155">100%</text><path d="M786 164V422" stroke="#527176" stroke-dasharray="3 5"/>
+</g>
+<text x="38" y="199" font-size="21">Algeria</text>
+<rect x="230" y="174" width="519.90" height="15" rx="2" fill="#79dfc0"/>
+<text x="805" y="188" fill="#79dfc0" font-size="17">72 / 77   (94%)</text>
+<rect x="230" y="197" width="55.60" height="15" rx="2" fill="#ffbc72"/>
+<text x="805" y="211" fill="#ffbc72" font-size="17">4 / 40   (10%)</text>
+<text x="38" y="267" font-size="21">Tunisia</text>
+<rect x="230" y="242" width="432.44" height="15" rx="2" fill="#79dfc0"/>
+<text x="805" y="256" fill="#79dfc0" font-size="17">7 / 9   (78%)</text>
+<rect x="230" y="265" width="37.07" height="15" rx="2" fill="#ffbc72"/>
+<text x="805" y="279" fill="#ffbc72" font-size="17">1 / 15   (7%)</text>
+<text x="38" y="335" font-size="21">Italy</text>
+<rect x="230" y="310" width="556.00" height="15" rx="2" fill="#79dfc0"/>
+<text x="805" y="324" fill="#79dfc0" font-size="17">23 / 23   (100%)</text>
+<rect x="230" y="333" width="40.68" height="15" rx="2" fill="#ffbc72"/>
+<text x="805" y="347" fill="#ffbc72" font-size="17">3 / 41   (7%)</text>
+<text x="38" y="403" font-size="21">Romania</text>
+<text x="38" y="424" fill="#b8d5d3" font-size="15">New region</text>
+<rect x="230" y="378" width="463.33" height="15" rx="2" fill="#79dfc0"/>
+<text x="805" y="392" fill="#79dfc0" font-size="17">5 / 6   (83%)</text>
+<rect x="230" y="401" width="0.00" height="15" rx="2" fill="#ffbc72"/>
+<text x="805" y="415" fill="#ffbc72" font-size="17">0 / 58   (0%)</text>
+<text x="38" y="460" font-size="16" fill="#c6d9d4">Rule: heat on 24 or more UTC dates across at least four months within 1 km.</text>
+<text x="38" y="485" font-size="15" fill="#aac8c5">AetherID  /  NASA FIRMS · NOAA-20 VIIRS  /  Clipped country feeds · 31–48° N</text>
+</g></svg>
