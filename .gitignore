@@ -1,0 +1,17 @@
+/data/
+/outputs/
+/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env*
+*.xlsx
+*.csv
+*.zip
+*.ipynb
+*.pth
+.DS_Store
+.vscode/
+.idea/
+.coverage
+.pytest_cache/
